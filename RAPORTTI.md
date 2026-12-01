@@ -16,14 +16,14 @@
 
 Projekti toteutettiin GitHub-tiimityönä hyödyntäen omia kehityshaaroja (`logika` ja `dizajn`) sekä Pull Request -katselmointeja ennen yhdistämistä `main`-haaraan.
 
-* **[Mate Mickiewicz] (`logika`-haara):**
+* **Mate Mickiewicz (`logika`-haara):**
   * Pelin HTML5 Canvas -perusrakenne (`index.html`)
   * Pelilogiikka, törmäystarkistukset ja fysiikka (`game.js`)
   * Kolme vaikeustasoa, partikkeliefektit ja Web Audio API -äänitehosteet (SFX)
   * Ennätyspisteiden tallennus selaimen `localStorage`-muistiin
   * GitHub-repositorion alustus, Pull Requestien yhdistäminen ja GitHub Pages -julkaisu
 
-* **[Evelin Kiss] (`dizajn`-haara):**
+* **Evelin Kiss (`dizajn`-haara):**
   * Pelin visuaalinen ilme, väripaletti ja neon-hehku-efektit (`style.css`)
   * Käyttöliittymän asettelu, painikkeet ja responsiivisuus
   * Taustamusiikin valinta ja integrointi (`music.mp3`)
