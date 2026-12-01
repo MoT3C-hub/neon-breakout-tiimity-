@@ -4,7 +4,7 @@ Moderni, neon-tyylinen tiilenmurskauspeli, joka on toteutettu ryhmätyönä HTML
 
 ## Pelaa peliä
 Peli on pelattavissa suoraan selaimessa GitHub Pagesin kautta:  
-**[Avaa Neon Breakout](https://mot3c-hub.github.io/neon-breakout-tiimity-/](https://mot3c-hub.github.io/neon-breakout-tiimity-/)**
+**[Avaa Neon Breakout](https://mot3c-hub.github.io/neon-breakout-tiimity-/)**
 
 ## Ominaisuudet
 - **3 erilaista kenttää** kasvavalla vaikeustasolla (sisältää kahden osuman panssaroituja tiiliä)
