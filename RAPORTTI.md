@@ -7,8 +7,8 @@
 
 ## 1. Projektin tekijät
 
-* **[Mate Mickiewicz]** (GitHub: `MoT3C-hub`)
-* **[Evelin Kiss]** (GitHub: `Ewe009`)
+* **Mate Mickiewicz** (GitHub: `MoT3C-hub`)
+* **Evelin Kiss** (GitHub: `Ewe009`)
 
 ---
 
